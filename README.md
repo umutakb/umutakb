@@ -1,16 +1,43 @@
-## Hi there 👋
+Hi, I'm Umut Akbulut 👋
+Statistics graduate building data-driven AI systems with Python.
+I focus on designing reliable, evaluation-oriented, production-ready LLM systems rather than demo-level AI applications.
 
-<!--
-**umutakb/umutakb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Background
+BSc in Statistics
+Strong foundation in:
+Probability Theory
+Statistical Inference
+Regression & Modeling
+Experimental Design
+Data Analysis
+I combine statistical thinking with modern LLM engineering.
 
-Here are some ideas to get you started:
+🧠 What I Build
+LLM-powered Text2SQL systems
+Multi-tenant AI architectures
+Schema-aware prompt systems
+SQL validation & hallucination guard layers
+RAG pipelines with structured evaluation
+LLM benchmarking & reliability frameworks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack
+Primary Language
+Python
+Data & Databases
+PostgreSQL, SQL, Vector Databases, FAISS
+AI / LLM
+OpenAI API, Embeddings, RAG architectures, Prompt Engineering
+Data Science
+Pandas, NumPy, Statistical Modeling
+Engineering
+Docker, REST APIs, Multi-tenant system design
+
+🚀 Current Focus
+Production-grade Text2SQL engines
+LLM reliability & evaluation
+Cost-aware LLM architectures
+Data-centric AI SaaS systems
+
+📫 Contact
+LinkedIn: (https://www.linkedin.com/in/umut-akbulut-2bb583240/)
+Email: (umutakb@hotmail.com)
